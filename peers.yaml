@@ -143,6 +143,7 @@ AS36692:
         - decix
         - swissix
         - franceix
+        - dc3-2.router.nl.coloclue.net
 
 AS20940:
     description: Akamai
@@ -574,6 +575,7 @@ AS6774:
         - decix
         - swissix
         - franceix
+        - dc3-2.router.nl.coloclue.net
 
 AS15169:
     description: Google
