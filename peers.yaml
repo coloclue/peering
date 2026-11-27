@@ -139,11 +139,12 @@ AS36692:
     description: OpenDNS
     import: AS-OPENDNS
     export: "AS8283:AS-COLOCLUE"
+    not_with:
+        - 2001:7f8:1::a503:6692:1
     not_on:
         - decix
         - swissix
         - franceix
-        - dc3-2.router.nl.coloclue.net
 
 AS20940:
     description: Akamai
@@ -571,11 +572,13 @@ AS6774:
     description: Belgacom International Carrier Services (aka BICS)
     import: AS6774:AS-BICS-TRANSIT
     export: "AS8283:AS-COLOCLUE"
+    not_with:
+        - 2001:7f8:1::a500:6774:1
     not_on:
         - decix
         - swissix
         - franceix
-        - dc3-2.router.nl.coloclue.net
+
 
 AS15169:
     description: Google
