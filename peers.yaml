@@ -1186,3 +1186,12 @@ AS218511:
     export: AS8283:AS-COLOCLUE
     gtsm: true
 
+AS212513:
+    description: OSNET TELEKOM
+    import: AS212513:AS-OSNET-DC
+    export: AS8283:AS-COLOCLUE
+
+AS48885:
+    description: Neocarrier Communications
+    import: AS48885:AS-CUSTOMERS
+    export: AS8283:AS-COLOCLUE
