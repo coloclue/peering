@@ -606,7 +606,7 @@ AS20932:
         - franceix
 
 AS25369:
-    description: Bandwidth Technologies
+    description: Hydra Communications Ltd (EU)
     import: AS-BANDWIDTH
     export: "AS8283:AS-COLOCLUE"
 
