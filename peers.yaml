@@ -1195,3 +1195,8 @@ AS48885:
     description: Neocarrier Communications
     import: AS48885:AS-CUSTOMERS
     export: AS8283:AS-COLOCLUE
+
+AS403001:
+    description: Mirage Global Technologies
+    import: AS-MIRAGE
+    export: AS8283:AS-COLOCLUE
